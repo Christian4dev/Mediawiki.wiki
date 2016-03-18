@@ -1,0 +1,14 @@
+===Welcome to the Mediawiki wiki!===
+
+Pour installer mediawiki sur ubuntu 14: 
+
+Voir https://doc.ubuntu-fr.org/mediawiki
+
+Dossier des extensions : 
+/var/lib/mediawiki/extensions/
+
+Lien vers les extentions : 
+https://www.mediawiki.org/wiki/Special:AllPages?from=&to=&namespace=102
+
+Syntaxe d'écriture : 
+https://www.mediawiki.org/wiki/Help:Formatting/fr
